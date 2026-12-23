@@ -1,0 +1,25 @@
+# Runtime caches
+.cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets & local config
+.env
+.env.*
+
+# Logs & databases
+*.log
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
